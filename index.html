@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<title>Árbol familiar La Spada</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra">
+  <div class="izq">
+    <button class="pill logo" id="btnMenu" aria-haspopup="menu" aria-expanded="false">Árbol familiar <svg class="i ch"><use href="#i-ab"/></svg></button>
+    <div class="menu" id="menu" role="menu" hidden>
+      <button role="menuitem" data-m="exportar">Exportar mis agregados</button>
+      <button role="menuitem" data-m="imprimir">Imprimir o guardar en PDF</button>
+      <button role="menuitem" data-m="cert">Qué tan seguro es cada dato</button>
+    </div>
+  </div>
+  <div class="seg" id="segCentro"></div>
+  <div class="der">
+    <button class="pill" id="btnBuscar"><svg class="i"><use href="#i-lupa"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button>
+    <button class="pill red" id="btnAgregar" aria-label="Agregar un antepasado" title="Agregar un antepasado"><svg class="i"><use href="#i-mas"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section id="v-arbol" class="vista"><svg id="lienzo" role="group" aria-label="Árbol familiar"><g id="mundo"></g></svg><div class="globo" id="globo" hidden></div></section>
+  <section id="v-docs" class="vista rueda" hidden></section>
+  <section id="v-tiempo" class="vista rueda" hidden></section>
+  <section id="v-lugares" class="vista" hidden><canvas id="mapa"></canvas><div id="marcas"></div><p class="pie">Mapa esquemático, ubicaciones aproximadas</p></section>
+  <section id="v-resumen" class="vista rueda" hidden></section>
+</main>
+
+<nav class="tabs" id="tabs" aria-label="Vistas">
+  <button data-v="arbol">Árbol</button><button data-v="docs">Documentos</button><button data-v="tiempo">Línea de tiempo</button><button data-v="lugares">Lugares</button><button data-v="resumen">Resumen</button>
+</nav>
+<div class="ctrl" id="ctrl"></div>
+<aside id="panel" class="panel" hidden aria-label="Detalle"></aside>
+<div id="visor" class="visor" hidden role="dialog" aria-modal="true" aria-label="Documento"></div>
+
+<dialog id="dBuscar" class="dlg"><input id="q" type="search" placeholder="Una persona, un lugar, un documento o un año" aria-label="Buscar" autocomplete="off"><div id="res"></div></dialog>
+<dialog id="dAgregar" class="dlg form"><form method="dialog" id="fAgregar">
+  <h2>Agregar un antepasado</h2>
+  <label>¿De quién es?<select name="hijo" required></select></label>
+  <label>Parentesco<select name="rol" required></select></label>
+  <label>Nombre completo<input name="nombre" required maxlength="80"></label>
+  <div class="dos"><label>Nacimiento<input name="nac" maxlength="30" placeholder="1901, o c. 1900"></label><label>Lugar<input name="lugar" maxlength="80"></label></div>
+  <label>¿De dónde sale el dato?<textarea name="fuente" rows="2" maxlength="400" placeholder="Una partida, un relato, una foto"></textarea></label>
+  <p class="nota">Se guarda solo en este navegador.</p>
+  <div class="fin"><button type="button" class="b2" data-cerrar>Cancelar</button><button class="b1" type="submit">Agregar</button></div>
+</form></dialog>
+<dialog id="dCert" class="dlg form"><div>
+  <h2>Qué tan seguro es cada dato</h2>
+  <p><span class="tag doc">Documentado</span> Lo dice una partida o un certificado, sea de tu carpeta o de un archivo público.</p>
+  <p><span class="tag ded">Deducido</span> Ningún papel lo dice directamente, pero se desprende de uno. Por ejemplo, un año de nacimiento calculado desde una edad. En el árbol, la <span class="punteada">línea punteada</span> marca los pasos de una generación a otra que ningún papel prueba directamente: algunos son deducidos y otros los contó la familia.</p>
+  <p><span class="tag fam">Según la familia</span> Lo contó la familia y todavía no hay un documento que lo pruebe.</p>
+  <p><span class="tag pista">Pista sin conectar</span> Está en un archivo público y coinciden el nombre o el pueblo, pero falta el papel que lo una con tu familia. Por eso esas personas no están en el árbol.</p>
+  <p><span class="tag ctx">Contexto</span> Cuenta cómo era el pueblo o la época. Sirve para imaginar cómo vivían, pero no prueba nada sobre esa persona.</p>
+  <p><b>Las banderas.</b> Cada una es la del Estado que gobernaba el pueblo cuando nació esa persona, no la de hoy. Si no se sabe dónde nació, se toma el pueblo donde aparece su familia. En la ficha dice de qué fecha sale. Los escudos están simplificados.</p>
+  <div class="fin"><button class="b1" data-cerrar>Entendido</button></div></div></dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-ab" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-mas" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menos" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></symbol><symbol id="i-izq" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="i-der" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol><symbol id="i-mira" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.01"/></symbol><symbol id="i-baja" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-arbol" viewBox="0 0 24 24"><circle cx="12" cy="18" r="2.5"/><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M12 15.5V12M6 8.5V12h12V8.5"/></symbol><symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h4l1.5-2.5h5L16 8h4v11H4z"/><circle cx="12" cy="13" r="3.2"/></symbol>
+  <symbol id="i-nota" viewBox="0 0 24 24"><path d="m5 19 1-4L16 5l3 3L9 18z"/></symbol><symbol id="i-ruta" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8.2 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.8"/></symbol>
+</defs></svg>
+<script src="datos.js"></script>
+<script src="banderas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
