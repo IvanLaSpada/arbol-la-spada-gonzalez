@@ -26,6 +26,7 @@
 
 <main>
   <section id="v-arbol" class="vista"><svg id="lienzo" role="group" aria-label="Árbol familiar"><g id="mundo"></g></svg><div class="globo" id="globo" hidden></div></section>
+  <section id="v-lineas" class="vista" hidden><svg id="lienzoL" role="group" aria-label="Conexiones entre generaciones"><g id="mundoL"></g></svg><p class="pie">Cada línea cuenta los papeles que nombran juntas a las dos personas. Tocala para verlos.</p></section>
   <section id="v-docs" class="vista rueda" hidden></section>
   <section id="v-tiempo" class="vista rueda" hidden></section>
   <section id="v-lugares" class="vista" hidden><canvas id="mapa"></canvas><div id="marcas"></div><p class="pie">Mapa esquemático, ubicaciones aproximadas</p></section>
@@ -33,7 +34,7 @@
 </main>
 
 <nav class="tabs" id="tabs" aria-label="Vistas">
-  <button data-v="arbol">Árbol</button><button data-v="docs">Documentos</button><button data-v="tiempo">Línea de tiempo</button><button data-v="lugares">Lugares</button><button data-v="resumen">Resumen</button>
+  <button data-v="arbol">Árbol</button><button data-v="lineas">Conexiones</button><button data-v="docs">Documentos</button><button data-v="tiempo">Línea de tiempo</button><button data-v="lugares">Lugares</button><button data-v="resumen">Resumen</button>
 </nav>
 <div class="ctrl" id="ctrl"></div>
 <aside id="panel" class="panel" hidden aria-label="Detalle"></aside>
@@ -56,6 +57,7 @@
   <p><span class="tag ded">Deducido</span> Ningún papel lo dice directamente, pero se desprende de uno. Por ejemplo, un año de nacimiento calculado desde una edad. En el árbol, la <span class="punteada">línea punteada</span> marca los pasos de una generación a otra que ningún papel prueba directamente: algunos son deducidos y otros los contó la familia.</p>
   <p><span class="tag fam">Según la familia</span> Lo contó la familia y todavía no hay un documento que lo pruebe.</p>
   <p><span class="tag pista">Pista sin conectar</span> Está en un archivo público y coinciden el nombre o el pueblo, pero falta el papel que lo una con tu familia. Por eso esas personas no están en el árbol.</p>
+  <p><b>Las líneas de Conexiones.</b> Cada línea une a una persona con su papá o su mamá y cuenta los papeles que nombran a las dos juntas. <span class="tag verde">Verde</span> dos papeles o más, o algo que la familia vivió y cuenta (en el círculo va una F si todavía no hay papel). <span class="tag naranja">Naranja</span> un solo papel. <span class="tag rojo">Roja</span> y punteada: un supuesto, porque ningún papel lo prueba o porque la unión se toma por probable. Tocá una línea para ver esos papeles.</p>
   <p><span class="tag ctx">Contexto</span> Cuenta cómo era el pueblo o la época. Sirve para imaginar cómo vivían, pero no prueba nada sobre esa persona.</p>
   <p><b>Las banderas.</b> Cada una es la del Estado que gobernaba el pueblo cuando nació esa persona, no la de hoy. Si no se sabe dónde nació, se toma el pueblo donde aparece su familia. En la ficha dice de qué fecha sale. Los escudos están simplificados.</p>
   <div class="fin"><button class="b1" data-cerrar>Entendido</button></div></div></dialog>

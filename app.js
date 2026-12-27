@@ -382,6 +382,101 @@ function quitar(id) { // con quien se haya cargado por encima
   quitar.ok = false; ids.forEach(x => { for (const k in P) for (const r of ['padre', 'madre']) if (P[k][r] === x) delete P[k][r]; }); ids.forEach(x => { delete P[x]; delete mio.notas[x]; delete mio.fotos[x]; }); mio.gente = mio.gente.filter(g => !ids.includes(g.id)); guardar(); cerrarPanel(); if (vista === 'arbol') dibujar();
 }
 
+/* ---------- conexiones: una línea por cada vínculo de padres e hijos, con los papeles que lo sostienen ---------- */
+// verde: dos papeles o más nombran juntos a los dos, o lo vivió y lo cuenta la familia · naranja: un solo papel · roja: supuesto (ningún papel, o la unión se toma por probable en un archivo)
+const LN = { raiz: D.raiz, gens: 4, f: 0 }, camL = { x: 0, y: 0, k: 1, base: 1 }, CW = 150, CH = 54, SX = 164, SY = 150;
+let AC = null;
+const prueba = (k, r) => {
+  if (!AC) { AC = {}; Object.values(D.actas).forEach(a => a.gente.forEach(g => (AC[g] = AC[g] || []).push(a))); }
+  const par = P[k][r], ds = D.docs.filter(d => d.gente.includes(k) && d.gente.includes(par)), as = (AC[k] || []).filter(a => a.gente.includes(par)), n = ds.length + as.length;
+  const priv = !!(D.privado?.includes(k) || D.privado?.includes(par)), sup = !!P[k].salto || n === 0;
+  const motivo = P[k].salto || (P[k].propio ? 'Lo agregaste vos desde la app, sin un papel que lo pruebe.' : P[k].cert === 'fam' ? 'Lo contó la familia y todavía no hay un papel que lo pruebe.' : 'Ningún papel del árbol nombra juntos a los dos.');
+  const fam = P[k].cert === 'fam' || P[par].cert === 'fam' || /lo contó la familia/.test(P[k].salto || ''); // lo que la familia vivió y cuenta cuenta como firme
+  return { k, r, par, ds, as, n, motivo, fam, nivel: priv ? 'priv' : fam ? 'verde' : sup ? 'rojo' : n === 1 ? 'naranja' : 'verde' };
+};
+const dice = v => v.nivel === 'priv' ? 'papeles no mostrados' : v.nivel === 'rojo' ? 'supuesto' : v.fam && !v.n ? 'lo cuenta la familia' : plural(v.n, 'papel', 'papeles');
+const partir = (n, max = 18) => { if (n.length <= max) return [n]; const ap = n.split(' '), c = ap.length > 2 && /^(la|de|di|del|della|lo)$/i.test(ap.at(-2)) ? -2 : -1; return ap.length > 1 ? [ap.slice(0, c).join(' '), ap.slice(c).join(' ')] : [n]; };
+function disponerL() {
+  const nodos = [], lineas = []; let hojas = 0;
+  const poner = (id, nivel) => {
+    const n = { id, nivel }; nodos.push(n);
+    const sabe = ['padre', 'madre'].filter(r => P[id][r] && P[P[id][r]]);
+    if (nivel < LN.gens && sabe.length) {
+      const hs = ['padre', 'madre'].map(r => {
+        if (sabe.includes(r)) { const h = poner(P[id][r], nivel + 1); lineas.push({ n, h, r, k: id, v: prueba(id, r) }); return h; }
+        const h = { ghost: true, hijo: id, rol: r, nivel: nivel + 1, x: hojas++ * SX + CW / 2 }; nodos.push(h); lineas.push({ n, h, r, k: id, ghost: true }); return h;
+      });
+      n.x = (hs[0].x + hs[1].x) / 2;
+    } else n.x = hojas++ * SX + CW / 2;
+    return n;
+  };
+  const raiz = poner(LN.raiz, 0), tope = Math.max(...nodos.map(n => n.nivel));
+  nodos.forEach(n => n.y = -n.nivel * SY);
+  Object.assign(LN, { nodos, lineas, ancho: hojas * SX - (SX - CW), ymin: -tope * SY - CH / 2, ymax: CH / 2, raizX: raiz.x });
+}
+const NIV = { 1: 'verde', 2: 'naranja', 3: 'rojo' };
+function dibujarL() {
+  const f = NIV[LN.f], prende = l => !f || l.v?.nivel === f, tocan = new Set();
+  let tl = '', tn = '';
+  for (const l of LN.lineas) {
+    const x1 = l.n.x, y1 = l.n.y - CH / 2, x2 = l.h.x, y2 = l.h.y + CH / 2, ym = (y1 + y2) / 2, d = `M${x1} ${y1}C${x1} ${ym} ${x2} ${ym} ${x2} ${y2}`;
+    if (l.ghost) { tl += `<path class="union vac${f ? ' apagado' : ''}" d="${d}"/>`; continue; }
+    const on = prende(l), v = l.v, rol = l.r === 'padre' ? 'su papá' : 'su mamá';
+    if (on) { tocan.add(l.k); tocan.add(v.par); }
+    tl += `<g class="lin ${v.nivel}${on ? '' : ' apagado'}" tabindex="0" role="button" data-l="${l.k}|${l.r}" aria-label="${esc(P[l.k].corto)} y ${rol}, ${esc(P[v.par].corto)}: ${dice(v)}"><path class="hit" d="${d}"/><path class="trazo" d="${d}"/><g class="bdg" transform="translate(${((x1 + x2) / 2).toFixed(1)} ${ym})"><circle r="11"/><text y="4">${v.nivel === 'priv' ? '–' : v.nivel === 'rojo' ? '?' : v.fam && !v.n ? 'F' : v.n}</text></g></g>`;
+  }
+  for (const n of LN.nodos) {
+    const x = n.x - CW / 2, y = n.y - CH / 2;
+    if (n.ghost) { tn += `<g class="nodo nv${f ? ' apagado' : ''}" tabindex="0" role="button" aria-label="Por descubrir" data-h="${n.hijo}" data-r="${n.rol}" transform="translate(${x} ${y})"><rect width="${CW}" height="${CH}" rx="13"/><text class="fe" x="${CW / 2}" y="${CH / 2 + 4}" font-size="11" text-anchor="middle">${n.rol === 'padre' ? 'papá' : 'mamá'} por descubrir</text></g>`; continue; }
+    const p = P[n.id], lin = partir(p.nombre), tot = [...lin, ...(p.fechas ? [p.fechas] : [])], fz = Math.max(...lin.map(t => t.length)) > 18 ? 10 : 11.5;
+    tn += `<g class="nodo${!f || tocan.has(n.id) ? '' : ' apagado'}" tabindex="0" role="button" aria-label="${esc(p.nombre)}, ${esc(p.par)}" data-p="${n.id}" transform="translate(${x} ${y})"><rect width="${CW}" height="${CH}" rx="13"/><circle cx="23" cy="${CH / 2}" r="13" style="fill:${n.nivel === 0 ? '#E2E6DC' : camino(n.id) ? '#D9CEBD' : '#D5E0D3'};filter:none"/><text x="23" y="${CH / 2 + 3.5}" font-size="10.5" font-style="italic" text-anchor="middle">${esc(p.ini)}</text>${tot.map((t, j) => `<text${j >= lin.length ? ' class="fe"' : ''} x="43" y="${(CH / 2 + (j - (tot.length - 1) / 2) * 13 + 4).toFixed(1)}" font-size="${j >= lin.length ? 10 : fz}">${esc(t)}</text>`).join('')}</g>`;
+  }
+  $('#mundoL').innerHTML = tl + tn;
+}
+function camaraL() { $('#mundoL').setAttribute('transform', `translate(${camL.x} ${camL.y}) scale(${camL.k})`); const o = $('#pct'); if (o && vista === 'lineas') o.textContent = Math.round(camL.k / camL.base * 100) + '%'; }
+function encuadrarL() {
+  const w = innerWidth, h = innerHeight, mv = w < 820, t = mv ? 110 : 78, b = mv ? 124 : 100, bw = LN.ancho, bh = LN.ymax - LN.ymin;
+  camL.k = camL.base = lim(Math.min((w - (mv ? 20 : 80)) / bw, (h - t - b) / bh), mv ? .5 : .42, 1.1);
+  camL.x = bw * camL.k <= w - 40 ? (w - bw * camL.k) / 2 : w / 2 - LN.raizX * camL.k; // si no entra entera a un tamaño legible, queda centrada en la persona y se arrastra
+  camL.y = bh * camL.k <= h - t - b ? t + (h - t - b - bh * camL.k) / 2 - LN.ymin * camL.k : h - b - CH / 2 * camL.k;
+  camaraL();
+}
+function acercarL(f, cx = innerWidth / 2, cy = innerHeight / 2) { const k = lim(camL.k * f, .06, 3), r = k / camL.k; camL.x = cx - (cx - camL.x) * r; camL.y = cy - (cy - camL.y) * r; camL.k = k; camaraL(); }
+function ponerSegL() {
+  const c = { verde: 0, naranja: 0, rojo: 0 }; LN.lineas.forEach(l => { if (!l.ghost && c[l.v.nivel] !== undefined) c[l.v.nivel]++; });
+  const ops = [`Todas ${c.verde + c.naranja + c.rojo}`, `<i class="pt verde"></i>Verdes ${c.verde}`, `<i class="pt naranja"></i>Naranjas ${c.naranja}`, `<i class="pt rojo"></i>Rojas ${c.rojo}`];
+  seg(ops, ops[LN.f], o => { LN.f = ops.indexOf(o); ponerSegL(); dibujarL(); });
+}
+const repintarL = () => { cerrarPanel(); disponerL(); ponerSegL(); dibujarL(); encuadrarL(); };
+pintores.lineas = () => {
+  const con = Object.keys(P).filter(k => P[k].padre || P[k].madre), nom = (a, b) => P[a].nombre.localeCompare(P[b].nombre, 'es'), dir = con.filter(k => camino(k)).sort((a, b) => camino(a).length - camino(b).length || nom(a, b)), otros = con.filter(k => !camino(k)).sort(nom);
+  if (!P[LN.raiz]) LN.raiz = D.raiz;
+  $('#ctrl').innerHTML = `<label class="pill">${ico('arbol')}<select id="selR" aria-label="Desde quién">${[['En línea directa', dir], ['Otros parientes', otros]].filter(([, l]) => l.length).map(([t, l]) => `<optgroup label="${t}">${l.map(k => `<option value="${k}"${k === LN.raiz ? ' selected' : ''}>${esc(P[k].nombre)}</option>`).join('')}</optgroup>`).join('')}</select></label><label class="pill"><select id="selN" aria-label="Generaciones">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => `<option value="${n}"${n === LN.gens ? ' selected' : ''}>${n + 1} generaciones</option>`).join('')}</select></label>${zoomHTML}`;
+  $('#selR').onchange = e => { LN.raiz = e.target.value; repintarL(); }; $('#selN').onchange = e => { LN.gens = +e.target.value; repintarL(); };
+  disponerL(); ponerSegL(); dibujarL(); encuadrarL();
+};
+function abrirLinea(k, r) {
+  const v = prueba(k, r), h = P[k], pa = P[v.par], rol = r === 'padre' ? 'papá' : 'mamá', TIT = { verde: 'Verde', naranja: 'Naranja', rojo: 'Roja', priv: 'Sin mostrar' };
+  const frase = v.nivel === 'priv' ? 'En este vínculo hay una persona viva. Por privacidad, en esta versión no se muestran sus papeles.'
+    : v.fam ? (v.n ? `Lo vivió y lo cuenta la familia, y además ${plural(v.n, 'papel nombra', 'papeles nombran')} juntos a los dos.` : 'Lo vivió y lo cuenta la familia. Todavía no hay un papel, pero no hace falta dudar.')
+    : v.nivel === 'verde' ? `${plural(v.n, 'papel nombra', 'papeles nombran')} juntos a los dos.`
+    : v.nivel === 'naranja' ? 'Un solo papel nombra juntos a los dos. Con un segundo papel quedaría firme.'
+    : v.n ? `Hay ${plural(v.n, 'papel', 'papeles')} en que se apoya, pero el vínculo se toma por supuesto.` : 'Ningún papel lo prueba: es un supuesto.';
+  abrirPanel(`<div class="cab"><div><h2>${esc(h.corto)} y su ${rol}</h2><p class="sub">${esc(h.nombre)} · ${esc(pa.nombre)}</p></div></div><p><span class="tag ${v.nivel}">${TIT[v.nivel]}</span>${v.fam && v.nivel !== 'priv' ? ' <span class="tag fam">Según la familia</span>' : ''}</p><p>${frase}</p>`
+    + (v.nivel === 'rojo' ? `<h3>Por qué es un supuesto</h3><p>${esc(v.motivo)}</p>` : v.fam && v.nivel !== 'priv' && P[k].salto ? `<h3>Qué dicen los papeles</h3><p>${esc(P[k].salto)}</p>` : '') + `<h3>Las dos personas</h3>${filaPersona(k)}${filaPersona(v.par)}`
+    + (v.nivel !== 'priv' && v.n ? `<h3>${v.nivel === 'rojo' ? 'Papeles en que se apoya' : 'Papeles'}</h3>${v.ds.map(d => `<button class="pers" data-doc="${d.id}">${ico('doc')}<span><b>${esc(d.tipo)} · ${esc(d.fecha)}</b><span>${esc(d.fuente)}</span></span></button>`).join('')}${v.as.map(filaActa).join('')}` : ''));
+}
+const lzL = $('#lienzoL'), tocarL = el => { if (!el) return; if (el.dataset.l) abrirLinea(...el.dataset.l.split('|')); else if (el.dataset.p) abrirPersona(el.dataset.p); else if (el.dataset.h) agregar(el.dataset.h, el.dataset.r); };
+arrastrable(lzL, (dx, dy) => { camL.x += dx; camL.y += dy; camaraL(); }, (f, x, y) => acercarL(f, x, y), e => tocarL(e.target.closest('[data-l],[data-p],[data-h]')));
+lzL.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tocarL(e.target.closest('[data-l],[data-p],[data-h]')); } });
+lzL.addEventListener('pointermove', e => {
+  const el = e.target.closest('[data-l],[data-p],[data-h]'); if (!el || e.buttons) return void (globo.hidden = true);
+  if (el.dataset.l) { const [k, r] = el.dataset.l.split('|'), v = prueba(k, r); globo.textContent = `${P[k].corto} y ${r === 'padre' ? 'su papá' : 'su mamá'}: ${dice(v)}`; }
+  else globo.textContent = el.dataset.p ? `${P[el.dataset.p].nombre} · ${P[el.dataset.p].par}` : `Por descubrir: ${el.dataset.r === 'padre' ? 'papá' : 'mamá'} de ${P[el.dataset.h].nombre}`;
+  globo.hidden = false; globo.style.left = e.clientX + 'px'; globo.style.top = e.clientY + 'px';
+});
+lzL.addEventListener('pointerleave', () => globo.hidden = true);
+
 /* ---------- acciones generales ---------- */
 const menu = $('#menu'), bM = $('#btnMenu'), verMenu = v => { menu.hidden = !v; bM.setAttribute('aria-expanded', v); };
 function accion(m) {
@@ -396,7 +491,7 @@ document.addEventListener('click', e => {
   if (b === bM) return verMenu(menu.hidden); if (b.id === 'btnBuscar') return buscar(); if (b.id === 'btnAgregar') return agregar();
   if ('cerrar' in d) return b.closest('dialog').close(); if (d.m) return accion(d.m); if (d.v) return ir(d.v); if ('full' in d) return pantalla(); if ('cierra' in d) return cerrarPanel();
   if (dB.open && (d.p || d.doc || d.lugar)) dB.close();
-  if (d.z) { const f = +d.z > 0 ? 1.35 : 1 / 1.35; return vista === 'arbol' ? acercar(f) : vista === 'lugares' ? zoomMapa(+d.z > 0 ? 1.8 : 1 / 1.8) : (zDoc = lim(+(zDoc + d.z * .2).toFixed(1), .6, 2), pintores.docs()); }
+  if (d.z) { const f = +d.z > 0 ? 1.35 : 1 / 1.35; return vista === 'arbol' ? acercar(f) : vista === 'lineas' ? acercarL(f) : vista === 'lugares' ? zoomMapa(+d.z > 0 ? 1.8 : 1 / 1.8) : (zDoc = lim(+(zDoc + d.z * .2).toFixed(1), .6, 2), pintores.docs()); }
   if (d.quitar) return quitar(d.quitar); if (d.ver) return verEnArbol(d.ver); if (d.fam) return verFamilia(d.fam); if (d.p) return abrirPersona(d.p); if (d.h) return agregar(d.h, d.r); if (d.lugar) return abrirLugar(d.lugar); if (d.doc) return abrirDoc(d.doc, +(d.pag || 0));
   if (d.ref) return doc(d.ref) ? abrirDoc(d.ref) : window.open(D.actas[d.ref]?.url || D.resumen.refs[d.ref][1], '_blank', 'noopener'); if (d.cap) return $('#cap' + d.cap).scrollIntoView();
 });
@@ -407,7 +502,7 @@ addEventListener('keydown', e => {
   if (V) { if (e.key === 'Escape') cerrarVisor(); if (e.key === 'ArrowLeft') visor.querySelector('.flecha.a').click(); if (e.key === 'ArrowRight') visor.querySelector('.flecha.b').click(); return; }
   if (e.key === 'Escape') { if (!menu.hidden) verMenu(false); else cerrarPanel(); }
 });
-let tR; addEventListener('resize', () => { clearTimeout(tR); tR = setTimeout(() => { if (V) entera(); if (vista === 'arbol') encuadrar(); if (vista === 'lugares') pintarMapa(); }, 120); });
+let tR; addEventListener('resize', () => { clearTimeout(tR); tR = setTimeout(() => { if (V) entera(); if (vista === 'arbol') encuadrar(); if (vista === 'lineas') encuadrarL(); if (vista === 'lugares') pintarMapa(); }, 120); });
 addEventListener('hashchange', () => { const h = location.hash.slice(1); if (pintores[h] && h !== vista) ir(h); });
 ir(pintores[location.hash.slice(1)] ? location.hash.slice(1) : 'arbol');
 })();
