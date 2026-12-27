@@ -280,16 +280,162 @@ window.DATOS = {
    "nombre": "Gerardo Goncebatt",
    "corto": "Gerardo",
    "ini": "GG",
-   "lazo": {
-    "con": "marciano",
-    "como": "Tío abuelo de Ivan. Falta saber el vínculo exacto con Marciano"
-   },
+   "padre": "goncebattp",
+   "madre": "delia",
+   "par": "Medio tío abuelo",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Hijo de Delia y medio hermano de Marciano."
+   ]
+  },
+  "pilar": {
+   "nombre": "Pilar Gonzalez",
+   "corto": "Pilar",
+   "ini": "PG",
+   "madre": "delia",
+   "par": "Tía abuela",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "juan": {
+   "nombre": "Juan Gonzalez",
+   "corto": "Juan",
+   "ini": "JG",
+   "madre": "delia",
    "par": "Tío abuelo",
    "fechas": "",
    "docs": [],
    "cert": "fam",
    "historia": [
-    "Falta saber el vínculo exacto con Marciano."
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "goncebattp": {
+   "nombre": "Goncebatt",
+   "corto": "Goncebatt",
+   "ini": "G",
+   "par": "Pareja de Delia",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "telmo": {
+   "nombre": "Telmo Goncebatt",
+   "corto": "Telmo",
+   "ini": "TG",
+   "padre": "goncebattp",
+   "madre": "delia",
+   "par": "Medio tío abuelo",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "carlosg": {
+   "nombre": "Carlos Goncebatt",
+   "corto": "Carlos",
+   "ini": "CG",
+   "padre": "goncebattp",
+   "madre": "delia",
+   "par": "Medio tío abuelo",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "rafael": {
+   "nombre": "Rafael Goncebatt",
+   "corto": "Rafael",
+   "ini": "RG",
+   "padre": "goncebattp",
+   "madre": "delia",
+   "par": "Medio tío abuelo",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "elisa": {
+   "nombre": "Elisa Goncebatt",
+   "corto": "Elisa",
+   "ini": "EG",
+   "padre": "goncebattp",
+   "madre": "delia",
+   "par": "Media tía abuela",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "guillarmenp": {
+   "nombre": "Guillarmen",
+   "corto": "Guillarmen",
+   "ini": "G",
+   "par": "Pareja de Delia",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "carlosgu": {
+   "nombre": "Carlos Guillarmen",
+   "corto": "Carlos",
+   "ini": "CG",
+   "padre": "guillarmenp",
+   "madre": "delia",
+   "par": "Medio tío abuelo",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "noemi": {
+   "nombre": "Noemí Guillarmen",
+   "corto": "Noemí",
+   "ini": "NG",
+   "padre": "guillarmenp",
+   "madre": "delia",
+   "par": "Media tía abuela",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
+   ]
+  },
+  "eduardo": {
+   "nombre": "Eduardo Guillarmen",
+   "corto": "Eduardo",
+   "ini": "EG",
+   "padre": "guillarmenp",
+   "madre": "delia",
+   "par": "Medio tío abuelo",
+   "fechas": "",
+   "docs": [],
+   "cert": "fam",
+   "historia": [
+    "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
    ]
   },
   "angel": {
@@ -365,7 +511,7 @@ window.DATOS = {
    "ini": "MG",
    "madre": "delia",
    "par": "Abuelo materno",
-   "fechas": "",
+   "fechas": "1947",
    "docs": [],
    "historia": [
     "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
@@ -391,7 +537,7 @@ window.DATOS = {
    "corto": "Delia",
    "ini": "DG",
    "par": "Bisabuela",
-   "fechas": "1933",
+   "fechas": "1933 – ?",
    "docs": [],
    "historia": [
     "Por privacidad, de las personas vivas se muestra solo el nombre y, si se sabe, el año de nacimiento."
@@ -6703,7 +6849,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a162",
+   "id": "a163",
    "anio": 1959,
    "fecha": "6 may 1959",
    "titulo": "Muere Antonia Limongi",
@@ -6722,7 +6868,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a163",
+   "id": "a164",
    "anio": 1969,
    "fecha": "2 jul 1969",
    "titulo": "Muere Prudencia Cardozo",
