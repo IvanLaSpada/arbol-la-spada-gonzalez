@@ -608,7 +608,7 @@ window.DATOS = {
     "Ya había muerto el 4 de agosto de 1822. Ese día Maria, de 20 años, prometió casarse, y tuvo que autorizarla un consejo de familia porque no le quedaban ni el padre ni la madre.",
     "La boda de Gaetano, en 1823, lo anota como «campagnolo», hombre de campo. El acta de defunción de Giuseppa, de 1854, dice que había sido «possidente», o sea propietario.",
     "En los índices de defunciones de Licodia, que empiezan en 1820, no está. Lo más probable es que haya muerto antes.",
-    "Su papá es el nombre que falta. Para casarse, Gaetano presentó la partida de defunción de ese abuelo, pero el acta de 1823 no escribe cómo se llamaba. La partida tiene que estar en la carpeta de esa boda, que no está en internet."
+    "Su papá es el nombre que falta. Para casarse, Gaetano presentó la partida de nacimiento de Paolo, la de su muerte y la de la muerte de ese abuelo. El acta de 1823 enumera los papeles por tipo («acta de muerte del abuelo paterno del novio»), sin nombres. Los nombres están en los papeles mismos, que tendrían que estar en la carpeta de esa boda. No está en internet."
    ],
    "archivo": true,
    "par": "6 generaciones atrás",
@@ -1112,24 +1112,26 @@ window.DATOS = {
    "padre": "michele",
    "madre": "giovannag",
    "par": "Tatarabuelo",
-   "salto": "El acta de 1913 llama Anna Maria a la mamá de Carmine, y la publicación de 1888 llama Maria Antonia a la novia de Giuseppe. Se las toma por la misma mujer: mismo marido, mismo apellido, y una hija, Giovanna Filomena, con los nombres de las dos abuelas de 1888."
+   "salto": "Las actas de los hijos, entre 1892 y 1913, llaman Anna Maria a la mujer de Giuseppe. Su nacimiento, de 1865, y la publicación de 1888 la llaman Maria Antonia. Se las toma por la misma mujer: mismo marido, mismo apellido y dos hijos, Giovanna Filomena y Alfonso Maria Pasquale, con los nombres de los padres de Maria Antonia. El acta del casamiento, que no apareció, lo confirmaría."
   },
   "annamaria": {
    "nombre": "Anna Maria Mercurio",
    "corto": "Anna Maria",
    "ini": "AM",
    "sexo": "f",
-   "fechas": "c. 1866 – después de 1913",
+   "fechas": "1865 – después de 1913",
    "docs": [],
    "historia": [
-    "Nació en Lustra. El acta de casamiento de su hijo Carmine la llama Anna Maria; la publicación del suyo, Maria Antonia."
+    "Nació en Lustra el 7 de agosto de 1865 y la anotaron como Maria Antonia, el nombre de la mamá de su papá.",
+    "En la publicación de su casamiento, en 1888, sigue siendo Maria Antonia. En las actas de sus hijos, en Rutino, ya es Anna Maria.",
+    "A una hija le puso Giovanna Filomena y a un hijo, Alfonso Maria Pasquale: los nombres de sus padres."
    ],
    "archivo": true,
    "padre": "pasquale",
    "madre": "filomena",
    "alias": "Maria Antonia",
    "par": "Tatarabuela",
-   "salto": "El acta de 1913 llama Anna Maria a la mamá de Carmine, y la publicación de 1888 llama Maria Antonia a la novia de Giuseppe. Se las toma por la misma mujer: mismo marido, mismo apellido, y una hija, Giovanna Filomena, con los nombres de las dos abuelas de 1888."
+   "salto": "Las actas de los hijos, entre 1892 y 1913, llaman Anna Maria a la mujer de Giuseppe. Su nacimiento, de 1865, y la publicación de 1888 la llaman Maria Antonia. Se las toma por la misma mujer: mismo marido, mismo apellido y dos hijos, Giovanna Filomena y Alfonso Maria Pasquale, con los nombres de los padres de Maria Antonia. El acta del casamiento, que no apareció, lo confirmaría."
   },
   "michele": {
    "nombre": "Michele Cortazzo",
@@ -1347,12 +1349,16 @@ window.DATOS = {
    "corto": "Pasquale",
    "ini": "PM",
    "sexo": "m",
-   "fechas": "s. XIX",
+   "fechas": "1841 – después de 1907",
    "docs": [],
    "historia": [
-    "«Possidente», es decir, propietario, según la publicación de matrimonio de su hija, en Lustra, en 1888."
+    "Nació en Lustra el 26 de noviembre de 1841. Es el primer Mercurio de su línea que firma: su papá y sus abuelos no sabían escribir.",
+    "Se casó a los 18 años, aunque el acta le pone 19. Entonces era jornalero. En 1879 ya figura como «possidente», propietario, y vivía en la via Roma.",
+    "Seguía vivo en 1907, cuando se casó su hija Michelina."
    ],
    "archivo": true,
+   "padre": "antoniom",
+   "madre": "mariantoniav",
    "par": "Trastatarabuelo"
   },
   "filomena": {
@@ -1360,13 +1366,339 @@ window.DATOS = {
    "corto": "Filomena",
    "ini": "FC",
    "sexo": "f",
-   "fechas": "s. XIX",
+   "fechas": "1840 – después de 1907",
    "docs": [],
    "historia": [
-    "La nombra la publicación de matrimonio de su hija, en 1888."
+    "Nació en Lustra el 1 de marzo de 1840. Tenía 9 años cuando murió su papá.",
+    "Se casó a los 20. En la carpeta de esa boda están la defunción de su papá y la de su abuelo.",
+    "Tuvo hijas con catorce años de diferencia: Maria Antonia en 1865 y Mariantonia Michelina en 1879. En 1907, cuando se casó Michelina, seguía viva."
    ],
    "archivo": true,
+   "padre": "francescocu",
+   "madre": "gaetanavac",
+   "alias": "Maria Filomena",
    "par": "Trastatarabuela"
+  },
+  "antoniom": {
+   "nombre": "Antonio Mercurio",
+   "corto": "Antonio",
+   "ini": "AM",
+   "sexo": "m",
+   "fechas": "1814 – después de 1865",
+   "docs": [],
+   "historia": [
+    "Jornalero. Nació en Lustra el 27 de enero de 1814, en la strada la Piazza.",
+    "Se casó en 1838 con una vecina de Rocca Cilento, la aldea de al lado. Ninguno de los dos sabía firmar.",
+    "Estuvo en la boda de su hijo Pasquale, en 1860. Su muerte no está en los libros de Lustra hasta 1865."
+   ],
+   "archivo": true,
+   "padre": "pasqualem",
+   "madre": "mariada",
+   "par": "6 generaciones atrás"
+  },
+  "mariantoniav": {
+   "nombre": "Maria Antonia Vitagliano",
+   "corto": "Maria Antonia",
+   "ini": "MV",
+   "sexo": "f",
+   "fechas": "1815 – después de 1860",
+   "docs": [],
+   "historia": [
+    "Nació en Rocca Cilento el 20 de noviembre de 1815, en la strada Sant’Anna. Se casó a los 22 años y se fue a vivir a Lustra.",
+    "Su nieta, la mamá de Carmine Cortazzo, llevó su nombre."
+   ],
+   "archivo": true,
+   "padre": "giuseppevt",
+   "madre": "annadan",
+   "par": "6 generaciones atrás"
+  },
+  "francescocu": {
+   "nombre": "Francesco Cuoco",
+   "corto": "Francesco",
+   "ini": "FC",
+   "sexo": "m",
+   "fechas": "c. 1793 – 1849",
+   "docs": [],
+   "historia": [
+    "Propietario, hijo de un sastre. Murió en su casa de Lustra el 24 de septiembre de 1849, a los 56 años.",
+    "Además de Filomena tuvo, entre otros, a Pasquale, a Luigi y a unos mellizos, en 1842."
+   ],
+   "archivo": true,
+   "padre": "pasqualecu",
+   "madre": "teresagi",
+   "par": "6 generaciones atrás"
+  },
+  "gaetanavac": {
+   "nombre": "Maria Gaetana Vaccaro",
+   "corto": "Maria Gaetana",
+   "ini": "MV",
+   "sexo": "f",
+   "fechas": "c. 1804 – después de 1860",
+   "docs": [],
+   "historia": [
+    "Tenía 36 años cuando nació Filomena, en 1840. Enviudó en 1849.",
+    "En mayo de 1860 dio su permiso para la boda de Filomena. Su muerte no está en los libros de Lustra hasta 1865; el acta diría quiénes fueron sus padres."
+   ],
+   "archivo": true,
+   "par": "6 generaciones atrás"
+  },
+  "pasqualem": {
+   "nombre": "Pasquale Mercurio",
+   "corto": "Pasquale",
+   "ini": "PM",
+   "sexo": "m",
+   "fechas": "c. 1779 – 1863",
+   "docs": [],
+   "historia": [
+    "En 1814, cuando nació Antonio, era «gualano»: cuidaba y manejaba bueyes. Tenía 35 años y no sabía firmar.",
+    "Murió en Lustra el 8 de abril de 1863, a los 80 años según el acta. Por la edad de 1814 habría tenido unos 84. Era viudo hacía casi diez años."
+   ],
+   "archivo": true,
+   "padre": "antoniomv",
+   "madre": "girolama",
+   "par": "7 generaciones atrás"
+  },
+  "mariada": {
+   "nombre": "Maria d’Agosto",
+   "corto": "Maria",
+   "ini": "MA",
+   "sexo": "f",
+   "fechas": "c. 1777 – 1853",
+   "docs": [],
+   "historia": [
+    "Murió en Lustra el 22 de diciembre de 1853, a los 76 años según el acta. La del nacimiento de Antonio le da 32 en 1814, así que pudo nacer entre 1777 y 1782.",
+    "Perdió a dos hijos: Girolama en 1821 y Giuseppe en 1831. Girolama llevaba el nombre de su suegra."
+   ],
+   "archivo": true,
+   "padre": "giuseppeda",
+   "madre": "graziacop",
+   "par": "7 generaciones atrás"
+  },
+  "giuseppevt": {
+   "nombre": "Giuseppe Vitagliano",
+   "corto": "Giuseppe",
+   "ini": "GV",
+   "sexo": "m",
+   "fechas": "c. 1767 – 1843",
+   "docs": [],
+   "historia": [
+    "Jornalero de Rocca Cilento. En 1815 vivía en la strada Sant’Anna, donde había muerto su mamá tres años antes.",
+    "Murió el 31 de octubre de 1843, a los 76 años, ocho meses después que su mujer."
+   ],
+   "archivo": true,
+   "padre": "giovannivt",
+   "madre": "rosasp",
+   "par": "7 generaciones atrás"
+  },
+  "annadan": {
+   "nombre": "Anna d’Angelo",
+   "corto": "Anna",
+   "ini": "AA",
+   "sexo": "f",
+   "fechas": "c. 1761 – 1843",
+   "docs": [],
+   "historia": [
+    "Campesina de Rocca Cilento. Murió el 28 de febrero de 1843, a los 82 años según el acta. La del nacimiento de su hija le da 45 en 1815, así que quizás tenía unos 73.",
+    "Además de Maria Antonia tuvo a Francesco, que se casó en 1820, y a Domenico, que murió en 1835 a los 33 años."
+   ],
+   "archivo": true,
+   "padre": "domenicodan",
+   "madre": "antoniamon",
+   "alias": "Anna Maria",
+   "par": "7 generaciones atrás"
+  },
+  "pasqualecu": {
+   "nombre": "Pasquale Cuoco",
+   "corto": "Pasquale",
+   "ini": "PC",
+   "sexo": "m",
+   "fechas": "s. XVIII – 1834",
+   "docs": [],
+   "historia": [
+    "Sastre de Lustra. Murió el 21 de octubre de 1834 en su casa de la Piazza.",
+    "El acta le da «unos 56 años», y con esa edad no pudo ser el papá de Francesco, nacido hacia 1793. Una de las dos edades está mal. El vínculo no depende de eso: la copia se sacó en 1860 para la boda de Filomena, como defunción de su abuelo."
+   ],
+   "archivo": true,
+   "padre": "gennarocu",
+   "madre": "antoniamer",
+   "par": "7 generaciones atrás"
+  },
+  "teresagi": {
+   "nombre": "Teresa Giordano",
+   "corto": "Teresa",
+   "ini": "TG",
+   "sexo": "f",
+   "fechas": "s. XVIII – antes de 1849",
+   "docs": [],
+   "historia": [
+    "La nombra el acta de defunción de su hijo Francesco, en 1849. Ya había muerto."
+   ],
+   "archivo": true,
+   "par": "7 generaciones atrás"
+  },
+  "antoniomv": {
+   "nombre": "Antonio Mercurio",
+   "corto": "Antonio",
+   "ini": "AM",
+   "sexo": "m",
+   "fechas": "s. XVIII – antes de 1863",
+   "docs": [],
+   "historia": [
+    "Jornalero, el Mercurio más antiguo del árbol. Lo nombra el acta de defunción de su hijo Pasquale, en 1863.",
+    "Su nieto Antonio, nacido en 1814, llevó su nombre."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "girolama": {
+   "nombre": "Girolama di Agosto",
+   "corto": "Girolama",
+   "ini": "GD",
+   "sexo": "f",
+   "fechas": "s. XVIII – antes de 1863",
+   "docs": [],
+   "historia": [
+    "La nombra el acta de defunción de su hijo Pasquale, en 1863. Una nieta también se llamó Girolama.",
+    "Tenía el mismo apellido que su nuera, Maria. Puede que fueran parientes, pero ningún papel lo dice."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "giuseppeda": {
+   "nombre": "Giuseppe d’Agosto",
+   "corto": "Giuseppe",
+   "ini": "GA",
+   "sexo": "m",
+   "fechas": "s. XVIII – antes de 1853",
+   "docs": [],
+   "historia": [
+    "Jornalero. Lo nombra el acta de defunción de su hija Maria, en 1853."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "graziacop": {
+   "nombre": "Grazia Coppola",
+   "corto": "Grazia",
+   "ini": "GC",
+   "sexo": "f",
+   "fechas": "s. XVIII – antes de 1853",
+   "docs": [],
+   "historia": [
+    "La nombra el acta de defunción de su hija Maria, en 1853.",
+    "En Rocca Cilento murió en 1818 otra Grazia Coppola, de 80 años. El acta la trata de «signora» y no nombra marido ni hijos: nada indica que sea ella."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "giovannivt": {
+   "nombre": "Giovanni Vitagliano",
+   "corto": "Giovanni",
+   "ini": "GV",
+   "sexo": "m",
+   "fechas": "s. XVIII – antes de 1812",
+   "docs": [],
+   "historia": [
+    "Jornalero de Rocca Cilento. Cuando murió su mujer, en julio de 1812, ya había fallecido."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "rosasp": {
+   "nombre": "Rosa Spinelli",
+   "corto": "Rosa",
+   "ini": "RS",
+   "sexo": "f",
+   "fechas": "c. 1740 – 1812",
+   "docs": [],
+   "historia": [
+    "Campesina. Murió en Rocca Cilento el 7 de julio de 1812, a los 72 años, en su casa de la strada Sant’Anna. Era viuda.",
+    "Es una de las personas más antiguas del árbol con fecha y edad: tendría que haber nacido hacia 1740."
+   ],
+   "archivo": true,
+   "padre": "giuseppesp",
+   "madre": "caterinagi",
+   "par": "8 generaciones atrás"
+  },
+  "domenicodan": {
+   "nombre": "Domenico d’Angelo",
+   "corto": "Domenico",
+   "ini": "DA",
+   "sexo": "m",
+   "fechas": "s. XVIII – antes de 1843",
+   "docs": [],
+   "historia": [
+    "Jornalero. Lo nombra el acta de defunción de su hija Anna, en 1843."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "antoniamon": {
+   "nombre": "Antonia Mondiello",
+   "corto": "Antonia",
+   "ini": "AM",
+   "sexo": "f",
+   "fechas": "s. XVIII – antes de 1843",
+   "docs": [],
+   "historia": [
+    "La nombra el acta de defunción de su hija Anna, en 1843. El apellido se lee igual en el acta y en el índice, aunque la letra deja alguna duda."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "gennarocu": {
+   "nombre": "Gennaro Cuoco",
+   "corto": "Gennaro",
+   "ini": "GC",
+   "sexo": "m",
+   "fechas": "s. XVIII – antes de 1834",
+   "docs": [],
+   "historia": [
+    "Jornalero de Lustra, el Cuoco más antiguo del árbol. Lo nombra el acta de defunción de su hijo Pasquale, en 1834."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "antoniamer": {
+   "nombre": "Antonia Mercurio",
+   "corto": "Antonia",
+   "ini": "AM",
+   "sexo": "f",
+   "fechas": "s. XVIII – antes de 1834",
+   "docs": [],
+   "historia": [
+    "La nombra el acta de defunción de su hijo Pasquale, en 1834.",
+    "Era una Mercurio en la familia Cuoco, tres generaciones antes de que Filomena se casara con otro Mercurio. Quizás venían de la misma casa, pero falta el papel que lo diga."
+   ],
+   "archivo": true,
+   "par": "8 generaciones atrás"
+  },
+  "giuseppesp": {
+   "nombre": "Giuseppe Spinelli",
+   "corto": "Giuseppe",
+   "ini": "GS",
+   "sexo": "m",
+   "fechas": "s. XVIII",
+   "docs": [],
+   "historia": [
+    "Lo nombra el acta de defunción de su hija Rosa, en 1812. Ella nació hacia 1740, así que él tuvo que nacer antes de 1725, más o menos.",
+    "Contando a Ivan, es la décima generación."
+   ],
+   "archivo": true,
+   "par": "9 generaciones atrás"
+  },
+  "caterinagi": {
+   "nombre": "Caterina Giordano",
+   "corto": "Caterina",
+   "ini": "CG",
+   "sexo": "f",
+   "fechas": "s. XVIII",
+   "docs": [],
+   "historia": [
+    "La nombra el acta de defunción de su hija Rosa, en 1812. Contando a Ivan, es la décima generación."
+   ],
+   "archivo": true,
+   "par": "9 generaciones atrás"
   },
   "giovannantonio": {
    "nombre": "Giovannantonio Montuori",
@@ -2919,7 +3251,8 @@ window.DATOS = {
    "historia": [
     "Es la persona del árbol con la fecha de nacimiento más antigua que se puede calcular. Era colono en Lauria.",
     "Tenía unos 68 años cuando los franceses saquearon el pueblo. En septiembre de 1811 fue él mismo a declarar la muerte de su hijo Luigi.",
-    "Murió en su casa el 3 de abril de 1818 a las veinte, a los 80 años. El escribiente empezó a anotar el nombre de su papá, «figlio del fu Lu…», y lo dejó por la mitad. Quizás se llamaba Luigi, como el hijo."
+    "Murió en su casa el 3 de abril de 1818 a las veinte, a los 80 años. El escribiente empezó a anotar el nombre de su papá, «figlio del fu Lu…», y lo dejó por la mitad. Quizás se llamaba Luigi, como el hijo.",
+    "Su muerte la declararon dos colonos: Luigi Fiorentino y un Gennaro Carlomagno. El apellido se lee con dificultad, porque el escribiente puso la «gn» como una sola letra con rulo, parecida a una «y», pero es el mismo que el de la mujer de Pietro. Podría ser pariente de ella, pero el acta no lo dice."
    ],
    "archivo": true,
    "par": "9 generaciones atrás",
@@ -3093,7 +3426,20 @@ window.DATOS = {
      40.2893
     ]
    ],
-   "cerca": 400000
+   "cerca": 400000,
+   "nota": "El pueblo de los Mercurio y los Cuoco, a pocos kilómetros de Rutino."
+  },
+  "rocca": {
+   "nombre": "Rocca Cilento",
+   "zona": "Lustra, Salerno, Italia",
+   "pos": [
+    [
+     15.0581,
+     40.2947
+    ]
+   ],
+   "cerca": 400000,
+   "nota": "Una aldea de Lustra con un castillo de tiempos de los normandos. En el siglo XIX llevaba sus propios libros. De ahí eran los Vitagliano, los d’Angelo y los Spinelli."
   },
   "copersito": {
    "nombre": "Copersito",
@@ -3234,7 +3580,7 @@ window.DATOS = {
    "anio": 1748,
    "fecha": "1748",
    "titulo": "Dos casas La Spada en el censo de 1748",
-   "texto": "Las dos en el barrio de la Carcarella. En una vivía Francesco, hijo de Mario y Stefana, con su mujer, Filippa, y sus hijos Emmanuele y Giuseppa. En la otra, Giuseppa, viuda de Carmelo, con cuatro varones de 8 a 18 años: Mario, Giuseppe, Alberto y Mauro. El papá de Paolo podría ser uno de esos chicos, pero falta el papel que lo diga.",
+   "texto": "Las dos en el barrio de la Carcarella. En una vivía Francesco, hijo de Mario y Stefana, con su mujer, Filippa, y sus hijos Emmanuele y Giuseppa. En la otra, Giuseppa, viuda de Carmelo, con cuatro varones de 8 a 18 años: Mario, Giuseppe, Alberto y Mauro. En esa hoja el apellido está escrito «Spata», no «La Spada». El papá de Paolo podría ser uno de esos chicos, pero falta el papel que lo diga. El mayor, Mario, tiene la edad justa para ser el Mario La Spada que se casó con Maria Accardo y tuvo hijos entre 1774 y 1783, más o menos. Tampoco eso está probado.",
    "lugar": "licodia",
    "actas": [
     "l-cen-1748a",
@@ -3440,6 +3786,44 @@ window.DATOS = {
    "historia": true
   },
   {
+   "id": "a93",
+   "anio": 1812,
+   "fecha": "7 jul 1812",
+   "titulo": "Muere Rosa Spinelli",
+   "texto": "En su casa de la strada Sant’Anna, a los 72 años. Era viuda de Giovanni Vitagliano. El acta nombra a sus padres, Giuseppe Spinelli y Caterina Giordano, que son la décima generación.",
+   "lugar": "rocca",
+   "actas": [
+    "m-def-1812"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "rosasp",
+    "giovannivt",
+    "giuseppesp",
+    "caterinagi"
+   ],
+   "historia": true
+  },
+  {
+   "id": "a94",
+   "anio": 1814,
+   "fecha": "27 ene 1814",
+   "titulo": "Nace Antonio Mercurio",
+   "texto": "Su papá, Pasquale, era «gualano»: trabajaba con bueyes.",
+   "lugar": "lustra",
+   "actas": [
+    "m-nac-1814"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "antoniom",
+    "pasqualem",
+    "mariada"
+   ]
+  },
+  {
    "id": "a16",
    "anio": 1814,
    "fecha": "5 may 1814",
@@ -3473,6 +3857,24 @@ window.DATOS = {
     "mariateresa",
     "domenicov",
     "santaa"
+   ]
+  },
+  {
+   "id": "a95",
+   "anio": 1815,
+   "fecha": "20 nov 1815",
+   "titulo": "Nace Maria Antonia Vitagliano",
+   "texto": "Hija de Giuseppe, jornalero, y de Anna d’Angelo.",
+   "lugar": "rocca",
+   "actas": [
+    "m-nac-1815"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "mariantoniav",
+    "giuseppevt",
+    "annadan"
    ]
   },
   {
@@ -3571,23 +3973,30 @@ window.DATOS = {
   {
    "id": "h23",
    "anio": 1820,
-   "fecha": "1820 – 1844",
+   "fecha": "1820 – 1853",
    "titulo": "Otros La Spada de Licodia",
-   "texto": "En los libros de matrimonios hay al menos cuatro familias más con el apellido: la de Mario y Maria Accardo, la de Sebastiano y Gaetana Rizzo, la de Vincenzo y Giuseppa Giandinoto, y la de Pasquale y Benedetta Guglielmino. Podrían ser parientes de los nuestros, pero ninguna de estas actas lo dice.",
+   "texto": "Mario y Maria Accardo tuvieron al menos tres hijos: Mattia, Sebastiano y Margarita. En 1822 Margarita vivía en la Carcarella, el mismo barrio que Maria, la hija de Paolo. Hay dos familias más, la de Vincenzo y Giuseppa Giandinoto y la de Pasquale y Benedetta Guglielmino. Sebastiano, Vincenzo y Pasquale tuvieron cada uno un hijo llamado Mario; como era costumbre repetir el nombre del abuelo, podrían ser hermanos o primos. Una de las actas, la de 1827, llama Pasquale al papá de Sebastiano, pero la madre es la misma. Ningún papel une a estas familias con Paolo. Para las bodas de Mattia, en 1820, y de una hija de Vincenzo, en 1829, se presentaron partidas de los padres y de los abuelos paternos: esas carpetas podrían decir si todos vienen de la misma casa.",
    "lugar": "licodia",
    "actas": [
     "l-mat-1820m",
     "l-mat-1822b",
+    "l-mat-1822m",
     "l-mat-1825v",
+    "l-def-1825s",
+    "l-def-1827s",
     "l-mat-1829f",
-    "l-mat-1844r"
+    "l-def-1832m",
+    "l-def-1832p",
+    "l-def-1834m",
+    "l-mat-1844r",
+    "l-def-1853m"
    ],
    "docs": [],
    "cert": "pista",
    "gente": []
   },
   {
-   "id": "a106",
+   "id": "a122",
    "anio": 1821,
    "fecha": "6 dic 1821",
    "titulo": "Domenico Cosentino y Rosa di Lascio se casan",
@@ -3608,7 +4017,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a107",
+   "id": "a123",
    "anio": 1822,
    "fecha": "17 feb 1822",
    "titulo": "Felice Limongi y Angiola Zaccara se casan",
@@ -3724,7 +4133,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a108",
+   "id": "a124",
    "anio": 1826,
    "fecha": "22 mar 1826",
    "titulo": "Nace Nicola Limongi",
@@ -3908,7 +4317,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a109",
+   "id": "a125",
    "anio": 1832,
    "fecha": "27 jul 1832",
    "titulo": "Nace Anna Maria Cosentino",
@@ -4054,7 +4463,25 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a110",
+   "id": "a96",
+   "anio": 1834,
+   "fecha": "21 oct 1834",
+   "titulo": "Muere Pasquale Cuoco",
+   "texto": "Sastre. La copia de su acta se sacó en 1860, para la boda de su nieta Filomena.",
+   "lugar": "lustra",
+   "actas": [
+    "m-def-1834"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "pasqualecu",
+    "gennarocu",
+    "antoniamer"
+   ]
+  },
+  {
+   "id": "a126",
    "anio": 1835,
    "fecha": "27 sep 1835",
    "titulo": "Vincenzo Limongi y Petronilla Lamboglia se casan",
@@ -4156,6 +4583,27 @@ window.DATOS = {
    ]
   },
   {
+   "id": "a97",
+   "anio": 1838,
+   "fecha": "11 jun 1838",
+   "titulo": "Antonio Mercurio y Maria Antonia Vitagliano se casan",
+   "texto": "Es la fecha de la iglesia, en Rocca Cilento. En el municipio de Lustra habían firmado la promesa el 28 de mayo.",
+   "lugar": "rocca",
+   "actas": [
+    "m-mat-1838"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "antoniom",
+    "mariantoniav",
+    "pasqualem",
+    "mariada",
+    "giuseppevt",
+    "annadan"
+   ]
+  },
+  {
    "id": "a38",
    "anio": 1840,
    "fecha": "3 feb 1840",
@@ -4177,6 +4625,24 @@ window.DATOS = {
    "historia": true
   },
   {
+   "id": "a98",
+   "anio": 1840,
+   "fecha": "1 mar 1840",
+   "titulo": "Nace Filomena Cuoco",
+   "texto": "Hija de Francesco, de 46 años, y de Maria Gaetana Vaccaro, de 36.",
+   "lugar": "lustra",
+   "actas": [
+    "m-nac-1840"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "filomena",
+    "francescocu",
+    "gaetanavac"
+   ]
+  },
+  {
    "id": "a39",
    "anio": 1841,
    "fecha": "26 feb 1841",
@@ -4196,7 +4662,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a111",
+   "id": "a127",
    "anio": 1841,
    "fecha": "7 nov 1841",
    "titulo": "Matteo di Lascio y Maria Teresa Vitale se casan",
@@ -4214,6 +4680,24 @@ window.DATOS = {
     "antoniam",
     "domenicov",
     "santaa"
+   ]
+  },
+  {
+   "id": "a99",
+   "anio": 1841,
+   "fecha": "26 nov 1841",
+   "titulo": "Nace Pasquale Mercurio",
+   "texto": "Hijo de Antonio, jornalero, y de Maria Antonia Vitagliano.",
+   "lugar": "lustra",
+   "actas": [
+    "m-nac-1841"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "pasquale",
+    "antoniom",
+    "mariantoniav"
    ]
   },
   {
@@ -4275,7 +4759,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a112",
+   "id": "a128",
    "anio": 1843,
    "fecha": "15 ene 1843",
    "titulo": "Nace Antonia Maria di Lascio",
@@ -4291,6 +4775,25 @@ window.DATOS = {
     "matteo",
     "mariateresa",
     "nicoladl"
+   ]
+  },
+  {
+   "id": "a100",
+   "anio": 1843,
+   "fecha": "28 feb 1843",
+   "titulo": "Muere Anna d’Angelo",
+   "texto": "Campesina, a los 82 años según el acta. Su marido la sobrevivió ocho meses.",
+   "lugar": "rocca",
+   "actas": [
+    "m-def-1843d"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "annadan",
+    "giuseppevt",
+    "domenicodan",
+    "antoniamon"
    ]
   },
   {
@@ -4311,6 +4814,25 @@ window.DATOS = {
     "matteob",
     "angelaper",
     "vincenzob"
+   ]
+  },
+  {
+   "id": "a101",
+   "anio": 1843,
+   "fecha": "31 oct 1843",
+   "titulo": "Muere Giuseppe Vitagliano",
+   "texto": "Jornalero, viudo, de 76 años.",
+   "lugar": "rocca",
+   "actas": [
+    "m-def-1843v"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "giuseppevt",
+    "annadan",
+    "giovannivt",
+    "rosasp"
    ]
   },
   {
@@ -4409,6 +4931,25 @@ window.DATOS = {
    "historia": true
   },
   {
+   "id": "a102",
+   "anio": 1849,
+   "fecha": "24 sep 1849",
+   "titulo": "Muere Francesco Cuoco",
+   "texto": "A los 56 años. Su hija Filomena tenía 9.",
+   "lugar": "lustra",
+   "actas": [
+    "m-def-1849"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "francescocu",
+    "gaetanavac",
+    "pasqualecu",
+    "teresagi"
+   ]
+  },
+  {
    "id": "a72",
    "anio": 1850,
    "fecha": "29 mar 1850",
@@ -4483,6 +5024,25 @@ window.DATOS = {
     "candida",
     "francescov",
     "mariam"
+   ]
+  },
+  {
+   "id": "a103",
+   "anio": 1853,
+   "fecha": "22 dic 1853",
+   "titulo": "Muere Maria d’Agosto",
+   "texto": "A los 76 años según el acta.",
+   "lugar": "lustra",
+   "actas": [
+    "m-def-1853"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "mariada",
+    "pasqualem",
+    "giuseppeda",
+    "graziacop"
    ]
   },
   {
@@ -4602,7 +5162,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a113",
+   "id": "a129",
    "anio": 1855,
    "fecha": "23 jun 1855",
    "titulo": "Nicola Limongi y Anna Maria Cosentino se casan",
@@ -4772,6 +5332,28 @@ window.DATOS = {
    ]
   },
   {
+   "id": "a104",
+   "anio": 1860,
+   "fecha": "5 jun 1860",
+   "titulo": "Pasquale Mercurio y Filomena Cuoco se casan",
+   "texto": "Es la fecha de la iglesia; la promesa ante el municipio es del 27 de mayo. Él firmó. La carpeta de esta boda guarda las defunciones del papá y del abuelo de ella.",
+   "lugar": "lustra",
+   "actas": [
+    "m-mat-1860"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "pasquale",
+    "filomena",
+    "antoniom",
+    "mariantoniav",
+    "francescocu",
+    "gaetanavac"
+   ],
+   "historia": true
+  },
+  {
    "id": "a54",
    "anio": 1861,
    "fecha": "6 mar 1861",
@@ -4841,7 +5423,26 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a114",
+   "id": "a105",
+   "anio": 1863,
+   "fecha": "8 abr 1863",
+   "titulo": "Muere Pasquale Mercurio, el abuelo",
+   "texto": "A los 80 años según el acta. El acta nombra a sus padres, Antonio y Girolama di Agosto.",
+   "lugar": "lustra",
+   "actas": [
+    "m-def-1863"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "pasqualem",
+    "mariada",
+    "antoniomv",
+    "girolama"
+   ]
+  },
+  {
+   "id": "a130",
    "anio": 1863,
    "fecha": "sep 1863",
    "titulo": "Giacomo Limongi y Antonia Maria di Lascio se casan",
@@ -4921,7 +5522,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a115",
+   "id": "a131",
    "anio": 1864,
    "fecha": "9 jul 1864",
    "titulo": "Nace Domenica Limongi",
@@ -4936,6 +5537,24 @@ window.DATOS = {
     "dominga",
     "nicolal",
     "annamc"
+   ]
+  },
+  {
+   "id": "a106",
+   "anio": 1865,
+   "fecha": "7 ago 1865",
+   "titulo": "Nace Maria Antonia Mercurio",
+   "texto": "La mamá de Carmine Cortazzo. En Rutino la van a llamar Anna Maria.",
+   "lugar": "lustra",
+   "actas": [
+    "m-nac-1865"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "annamaria",
+    "pasquale",
+    "filomena"
    ]
   },
   {
@@ -4958,7 +5577,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a116",
+   "id": "a132",
    "anio": 1867,
    "fecha": "10 mar 1867",
    "titulo": "Nace Vincenzo Limongi",
@@ -5053,7 +5672,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a117",
+   "id": "a133",
    "anio": 1877,
    "fecha": "mar 1877",
    "titulo": "Muere Angiola Zaccara",
@@ -5069,6 +5688,23 @@ window.DATOS = {
     "felice",
     "nicolaz",
     "annaf"
+   ]
+  },
+  {
+   "id": "a107",
+   "anio": 1879,
+   "fecha": "6 ene 1879",
+   "titulo": "Nace Mariantonia Michelina Mercurio",
+   "texto": "Hermana menor de Maria Antonia. Su papá ya figura como propietario y firma el acta.",
+   "lugar": "lustra",
+   "actas": [
+    "m-nac-1879"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "pasquale",
+    "filomena"
    ]
   },
   {
@@ -5111,7 +5747,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a118",
+   "id": "a134",
    "anio": 1884,
    "fecha": "11 mar 1884",
    "titulo": "Muere Petronilla Lamboglia",
@@ -5130,7 +5766,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a119",
+   "id": "a135",
    "anio": 1885,
    "fecha": "22 sep 1885",
    "titulo": "Nace una Mauricia Prudencia Cardozo",
@@ -5147,7 +5783,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a120",
+   "id": "a136",
    "anio": 1887,
    "fecha": "1887",
    "titulo": "Nace Marciano Gonzalez en Concordia",
@@ -5184,7 +5820,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a93",
+   "id": "a108",
    "anio": 1888,
    "fecha": "23 ene 1888",
    "titulo": "Se publica la boda de Giuseppe Cortazzo",
@@ -5205,7 +5841,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a121",
+   "id": "a137",
    "anio": 1888,
    "fecha": "may 1888",
    "titulo": "Los Limongi ya están en La Paz",
@@ -5247,7 +5883,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a122",
+   "id": "a138",
    "anio": 1889,
    "fecha": "30 dic 1889",
    "titulo": "Muere Santiago Limongi",
@@ -5264,7 +5900,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a123",
+   "id": "a139",
    "anio": 1890,
    "fecha": "31 oct 1890",
    "titulo": "Vicente y Dominga Limongi se casan",
@@ -5286,7 +5922,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a124",
+   "id": "a140",
    "anio": 1891,
    "fecha": "27 oct 1891",
    "titulo": "Nace Antonia Limongi",
@@ -5308,7 +5944,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a94",
+   "id": "a110",
    "anio": 1892,
    "fecha": "2 feb 1892",
    "titulo": "Nace Enrichetta Montuori",
@@ -5326,7 +5962,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a95",
+   "id": "a111",
    "anio": 1892,
    "fecha": "26 jul 1892",
    "titulo": "Nace Carmine Cortazzo",
@@ -5344,7 +5980,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a125",
+   "id": "a141",
    "anio": 1893,
    "fecha": "28 ago 1893",
    "titulo": "Nace un hermano de Antonia",
@@ -5383,7 +6019,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a126",
+   "id": "a142",
    "anio": 1895,
    "fecha": "may 1895",
    "titulo": "El censo pasa por la casa de Candelaria",
@@ -5414,7 +6050,7 @@ window.DATOS = {
    "gente": []
   },
   {
-   "id": "a128",
+   "id": "a144",
    "anio": 1897,
    "fecha": "14 abr 1897",
    "titulo": "Nace Máxima Anastasia Núñez",
@@ -5431,7 +6067,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a96",
+   "id": "a112",
    "anio": 1897,
    "fecha": "6 nov 1897",
    "titulo": "Angelo La Spada y Anna Vacirca se casan",
@@ -5453,7 +6089,24 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a102",
+   "id": "a109",
+   "anio": 1900,
+   "fecha": "8 nov 1900",
+   "titulo": "Nace Alfonso Maria Pasquale Cortazzo",
+   "texto": "Hermano de Carmine. Lleva el nombre de su abuelo Mercurio.",
+   "lugar": "rutino",
+   "actas": [
+    "m-nac-1900"
+   ],
+   "docs": [],
+   "cert": "doc",
+   "gente": [
+    "giuseppe",
+    "annamaria"
+   ]
+  },
+  {
+   "id": "a118",
    "anio": 1900,
    "fecha": "9 nov 1900",
    "titulo": "Nace Paolo, hijo de Angelo y Anna",
@@ -5470,7 +6123,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a97",
+   "id": "a113",
    "anio": 1903,
    "fecha": "21 abr 1903",
    "titulo": "Muere Teresa Volpe",
@@ -5489,7 +6142,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a98",
+   "id": "a114",
    "anio": 1903,
    "fecha": "12 oct 1903",
    "titulo": "Muere Giovannantonio Montuori",
@@ -5508,7 +6161,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a129",
+   "id": "a145",
    "anio": 1907,
    "fecha": "may 1907",
    "titulo": "Muere Anna Maria Cosentino",
@@ -5546,7 +6199,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a130",
+   "id": "a146",
    "anio": 1908,
    "fecha": "ago 1908",
    "titulo": "Muere Nicola Limongi",
@@ -5566,7 +6219,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a132",
+   "id": "a148",
    "anio": 1909,
    "fecha": "24 mar 1909",
    "titulo": "Nace Argentina Juana García",
@@ -5598,7 +6251,7 @@ window.DATOS = {
    "gente": []
   },
   {
-   "id": "a133",
+   "id": "a149",
    "anio": 1910,
    "fecha": "22 dic 1910",
    "titulo": "Nace José Antonio García",
@@ -5614,7 +6267,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a134",
+   "id": "a150",
    "anio": 1911,
    "fecha": "18 nov 1911",
    "titulo": "Muere María Ramírez",
@@ -5630,7 +6283,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a99",
+   "id": "a115",
    "anio": 1913,
    "fecha": "2 feb 1913",
    "titulo": "Carmine Cortazzo y Enrichetta Montuori se casan",
@@ -5652,7 +6305,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a135",
+   "id": "a151",
    "anio": 1913,
    "fecha": "5 abr 1913",
    "titulo": "Juan García y Antonia Limongi se casan",
@@ -5674,7 +6327,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a136",
+   "id": "a152",
    "anio": 1913,
    "fecha": "1913",
    "titulo": "Muere Antonio García en España",
@@ -5692,7 +6345,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a103",
+   "id": "a119",
    "anio": 1916,
    "fecha": "26 dic 1916",
    "titulo": "Angelo y su hija Lucia llegan a Nueva York",
@@ -5731,7 +6384,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a137",
+   "id": "a153",
    "anio": 1922,
    "fecha": "4 ago 1922",
    "titulo": "Muere Juan García",
@@ -5752,7 +6405,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a138",
+   "id": "a154",
    "anio": 1922,
    "fecha": "oct 1922",
    "titulo": "Nace Ramona Abelina García",
@@ -5789,7 +6442,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a101",
+   "id": "a117",
    "anio": 1929,
    "fecha": "15 sep 1929",
    "titulo": "Muere Maria Clementina Barone",
@@ -5805,7 +6458,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a140",
+   "id": "a156",
    "anio": 1936,
    "fecha": "5 ene 1936",
    "titulo": "Muere Candelaria Cardozo",
@@ -5823,7 +6476,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a141",
+   "id": "a157",
    "anio": 1944,
    "fecha": "17 may 1944",
    "titulo": "Nazario Cardozo y Ramona Abelina García se casan",
@@ -5844,7 +6497,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a143",
+   "id": "a159",
    "anio": 1946,
    "fecha": "antes de ago 1946",
    "titulo": "Muere Dorotea Núñez",
@@ -5862,7 +6515,7 @@ window.DATOS = {
    "dia": 0
   },
   {
-   "id": "a142",
+   "id": "a158",
    "anio": 1946,
    "fecha": "16 jun 1946",
    "titulo": "Muere Dominga Limongi",
@@ -5881,7 +6534,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a144",
+   "id": "a160",
    "anio": 1946,
    "fecha": "29 ago 1946",
    "titulo": "Marciano Gonzalez y Máxima Anastasia Núñez se casan",
@@ -5902,7 +6555,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a145",
+   "id": "a161",
    "anio": 1949,
    "fecha": "24 jul 1949",
    "titulo": "Muere Marciano Gonzalez",
@@ -5918,7 +6571,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a104",
+   "id": "a120",
    "anio": 1949,
    "fecha": "15 oct 1949",
    "titulo": "Muere Angelo La Spada",
@@ -6050,7 +6703,7 @@ window.DATOS = {
    "historia": true
   },
   {
-   "id": "a146",
+   "id": "a162",
    "anio": 1959,
    "fecha": "6 may 1959",
    "titulo": "Muere Antonia Limongi",
@@ -6069,7 +6722,7 @@ window.DATOS = {
    ]
   },
   {
-   "id": "a147",
+   "id": "a163",
    "anio": 1969,
    "fecha": "2 jul 1969",
    "titulo": "Muere Prudencia Cardozo",
@@ -6340,9 +6993,19 @@ window.DATOS = {
     "sobre": "Cortazzo · 1842 – 1888",
     "titulo": "De Casigliano a Rutino",
     "p": [
-     "El papá de Carmine, [[p:giuseppe|Giuseppe Cortazzo]], nació en Rutino el 22 de septiembre de 1855.{r-nac-1855} En enero de 1888 se publicó su casamiento con [[p:annamaria|Maria Antonia Mercurio]], nacida en Lustra.{r-pub-1888} El acta de 1913 la llama Anna Maria, así que ese vínculo también está marcado como deducido.",
+     "El papá de Carmine, [[p:giuseppe|Giuseppe Cortazzo]], nació en Rutino el 22 de septiembre de 1855.{r-nac-1855} En enero de 1888 se publicó su casamiento con [[p:annamaria|Maria Antonia Mercurio]], nacida en Lustra el 7 de agosto de 1865.{r-pub-1888}{m-nac-1865} Las actas de sus hijos la llaman Anna Maria,{r-mat-1913} así que ese vínculo también está marcado como deducido.",
      "Los padres de Giuseppe, [[p:michele|Michele Cortazzo]] y [[p:giovannag|Giovanna Greco]], se casaron el 28 de agosto de 1854.{r-mat-1854} Para esa boda el comune juntó copias de las actas de la familia, y la carpeta se conserva. Ahí dice que el papá de Michele, [[p:giuseppec|otro Giuseppe]], murió en Rutino en 1842 y que había nacido en Casigliano, hijo de [[p:barnaba|Barnaba Cortazzo]] y Arcangela Figliola.{c54-giuseppe} Michele juró que no sabía dónde había muerto su abuelo Barnaba.",
      "La misma boda deja una contradicción sin resolver. El acta da por presente a la mamá de la novia, [[p:catarina|Catarina Volpe]]. Su defunción está fechada tres días después,{r-def-1854} pero la copia que está en la carpeta es del 26 de agosto y las publicaciones de julio ya la llaman difunta. Alguna de esas fechas está mal."
+    ]
+   },
+   {
+    "sobre": "Mercurio y Cuoco · 1740 – 1907",
+    "titulo": "La gente de Lustra",
+    "p": [
+     "Maria Antonia era hija de [[p:pasquale|Pasquale Mercurio]] y de [[p:filomena|Filomena Cuoco]], que se casaron en Lustra en 1860.{m-mat-1860} Pasquale tenía 18 años y era jornalero. Su papá, [[p:antoniom|Antonio]], no sabía firmar;{m-mat-1838} él sí. En 1879 ya figuraba como propietario.{m-nac-1879}",
+     "El [[p:pasqualem|abuelo Pasquale]] cuidaba bueyes.{m-nac-1814} Murió en 1863, y su acta nombra a los Mercurio más antiguos que aparecieron: otro [[p:antoniomv|Antonio]] y [[p:girolama|Girolama di Agosto]].{m-def-1863} Los Cuoco tenían otro oficio: el abuelo de Filomena, también [[p:pasqualecu|Pasquale]], era sastre.{m-def-1834}",
+     "La línea más larga pasa por la mamá de Pasquale, [[p:mariantoniav|Maria Antonia Vitagliano]]. Era de Rocca Cilento, la aldea de al lado.{m-nac-1815} Ahí murieron en 1843, con ocho meses de diferencia, sus padres, [[p:annadan|Anna d’Angelo]] y [[p:giuseppevt|Giuseppe]].{m-def-1843d}{m-def-1843v} Y ahí había muerto en 1812 la mamá de Giuseppe, [[p:rosasp|Rosa Spinelli]], a los 72 años. Su acta nombra a sus padres, y con ellos esta rama también llega a la décima generación.{m-def-1812}",
+     "*Queda una edad que no cierra.* El acta del sastre Pasquale le da unos 56 años en 1834, muy pocos para ser el papá de Francesco, nacido hacia 1793. La copia se sacó como defunción del abuelo de Filomena, así que lo más probable es que una de las dos edades esté mal.{m-def-1834}{m-def-1849}"
     ]
    },
    {
@@ -6454,7 +7117,7 @@ window.DATOS = {
     "titulo": "Los más viejos",
     "p": [
      "De los más viejos casi todo lo que hay es su acta de defunción, y trae poco: la edad, el oficio, la casa, los padres. Con eso alcanza para saber que eran gente de campo. Había jornaleros, pastores, hilanderas y colonos que trabajaban tierra ajena. La mayoría murió en su casa, y casi ninguno de los vecinos que fueron a declararlo sabía firmar.",
-     "La fecha de nacimiento más antigua que se puede calcular es la de [[p:pietrol|Pietro Limongi]], de Lauria, hacia 1738.{b-def-1818} Le sigue la de [[p:brigida|Brigida Miglino]], de Rutino, hacia 1740.{r-def-1816} Los papás de Brigida, [[p:salvatorem|Salvatore]] y [[p:chiarab|Chiara Borrelli]], nacieron todavía antes. Contando a Ivan, Pietro, Salvatore y Chiara son la décima generación.",
+     "La fecha de nacimiento más antigua que se puede calcular es la de [[p:pietrol|Pietro Limongi]], de Lauria, hacia 1738.{b-def-1818} Le siguen dos de hacia 1740: [[p:brigida|Brigida Miglino]], de Rutino,{r-def-1816} y [[p:rosasp|Rosa Spinelli]], de Rocca Cilento.{m-def-1812} Los papás de Brigida, [[p:salvatorem|Salvatore]] y [[p:chiarab|Chiara Borrelli]], y los de Rosa, [[p:giuseppesp|Giuseppe]] y [[p:caterinagi|Caterina Giordano]], nacieron todavía antes. Contando a Ivan, los cuatro son la décima generación, igual que Pietro.",
      "A los de Lauria les tocó el saqueo de agosto de 1806, cuando las tropas francesas mataron a unas mil personas y quemaron las iglesias.{lauria-1806} Ahí se perdieron libros de la parroquia. Por eso, en 1835, a [[p:vincenzol|Vincenzo Limongi]] no le pudieron decir cuándo había muerto su abuelo [[p:elia|Elia]].{b-car-1835} En septiembre de 1811, Pietro fue en persona a declarar la muerte de su hijo [[p:luigil|Luigi]].{b-def-1811}",
      "Después llegaron el hambre y el tifus de 1816 y 1817.{tifus-1817} En los libros de Rutino las muertes pasaron de unas 15 por año a 51. *Eso cuenta la época, no a cada persona:* en la ficha de cada uno va aparte, con la etiqueta «Contexto»."
     ]
@@ -6467,6 +7130,7 @@ window.DATOS = {
      "Las partidas de Marciano y de Ramona Rosa confirmarían además los dos vínculos que hoy se apoyan en lo que contó la familia. También faltan un papel que nombre a Rosa Galato y la defunción de Máxima Anastasia. Para seguir con los García hace falta el bautismo de Juan, de hacia 1883: si nació en Campos y Salave, está en los libros de esa parroquia.",
      "La copia completa del acta de Juana, pedida al comune de Rutino, confirmaría a Carmine y Enrichetta.",
      "Para subir más por los La Spada hay dos lugares, y ninguno está en internet. Uno es la carpeta de la boda de Gaetano, de 1823, acta 68: ahí tiene que estar la partida de defunción de su abuelo paterno, que es el nombre que falta. El otro es la parroquia de Santa Margherita, en Licodia Eubea, que conserva bautismos desde 1613 y matrimonios desde 1649.{santa-margherita} Ahí quizás se pueda saber también si los Vacirca y el Emanuele Falcone del censo de 1748 son los nuestros.",
+     "En la rama de Lustra falta la muerte de [[p:gaetanavac|Maria Gaetana Vaccaro]], posterior a 1860, que nombraría a sus padres. También falta el casamiento de ella con Francesco Cuoco: los libros de Lustra de 1821 a 1826 y el de 1831 no están en internet.",
      "Buscados y no encontrados: las defunciones de los padres de Gaetano La Spada, Paolo y Paola, que murieron antes de agosto de 1822; la de Vincenzo Montuori en Pisciotta; los casamientos de Giuseppe Cortazzo con Lucia Botti, de Francesco Greco con Catarina Volpe y de Michele Barone con Serafina della Polla; y la entrada de Anna a la Argentina.{cemla}",
      "Hacia atrás, el registro civil se termina a principios del siglo XIX. Lo anterior habría que buscarlo en los libros de las parroquias de Rutino, de Pisciotta, de Licodia Eubea y de Lauria, donde una parte se quemó en 1806. Del lado de los Cardozo, el paso siguiente es Corrientes: ahí nació Eugenio, y quizás también su mamá, Petronila.",
      "Para los Villalba y los Coronel queda un padrón. Entre 1803 y 1805 la parroquia de Paraná censó a los vecinos de Alcaraz, Feliciano y las Estacas.{alcaraz} Si Eugenio ya vivía ahí, puede estar anotado con sus padres. También están los libros de la parroquia de Esquina, que era la de Victoria. Ninguna de las dos cosas apareció en internet."
@@ -6799,6 +7463,236 @@ window.DATOS = {
     "teresa",
     "micheleb",
     "serafina"
+   ]
+  },
+  "m-def-1812": {
+   "id": "m-def-1812",
+   "anio": 1812,
+   "tipo": "Defunción",
+   "donde": "Rocca Cilento, 1812, n.º 9",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua574214/wWEa3kB",
+   "gente": [
+    "rosasp",
+    "giovannivt",
+    "giuseppesp",
+    "caterinagi"
+   ]
+  },
+  "m-nac-1814": {
+   "id": "m-nac-1814",
+   "anio": 1814,
+   "tipo": "Nacimiento",
+   "donde": "Lustra, 1814, n.º 23 (copia en la carpeta de la boda de 1838)",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037293/0nGYo8q",
+   "gente": [
+    "antoniom",
+    "pasqualem",
+    "mariada"
+   ]
+  },
+  "m-nac-1815": {
+   "id": "m-nac-1815",
+   "anio": 1815,
+   "tipo": "Nacimiento",
+   "donde": "Rocca Cilento, 1815, n.º 13 (copia en la carpeta de la boda de 1838)",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037293/04kKazY",
+   "gente": [
+    "mariantoniav",
+    "giuseppevt",
+    "annadan"
+   ]
+  },
+  "m-def-1834": {
+   "id": "m-def-1834",
+   "anio": 1834,
+   "tipo": "Defunción",
+   "donde": "Lustra, 1834 (copia en la carpeta de la boda de 1860)",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037323/LexyQGV",
+   "gente": [
+    "pasqualecu",
+    "gennarocu",
+    "antoniamer"
+   ]
+  },
+  "m-mat-1838": {
+   "id": "m-mat-1838",
+   "anio": 1838,
+   "tipo": "Matrimonio",
+   "donde": "Lustra, 1838, n.º 3",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037357/5vBP2ll",
+   "gente": [
+    "antoniom",
+    "mariantoniav",
+    "pasqualem",
+    "mariada",
+    "giuseppevt",
+    "annadan"
+   ]
+  },
+  "m-nac-1840": {
+   "id": "m-nac-1840",
+   "anio": 1840,
+   "tipo": "Nacimiento",
+   "donde": "Lustra, 1840, n.º 3 (copia en la carpeta de la boda de 1860)",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037323/5YAMZrl",
+   "gente": [
+    "filomena",
+    "francescocu",
+    "gaetanavac"
+   ]
+  },
+  "m-nac-1841": {
+   "id": "m-nac-1841",
+   "anio": 1841,
+   "tipo": "Nacimiento",
+   "donde": "Lustra, 1841, n.º 22",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037542/0nGYmVZ",
+   "gente": [
+    "pasquale",
+    "antoniom",
+    "mariantoniav"
+   ]
+  },
+  "m-def-1843d": {
+   "id": "m-def-1843d",
+   "anio": 1843,
+   "tipo": "Defunción",
+   "donde": "Rocca Cilento, 1843, n.º 2",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1471248/wOqK63G",
+   "gente": [
+    "annadan",
+    "giuseppevt",
+    "domenicodan",
+    "antoniamon"
+   ]
+  },
+  "m-def-1843v": {
+   "id": "m-def-1843v",
+   "anio": 1843,
+   "tipo": "Defunción",
+   "donde": "Rocca Cilento, 1843, n.º 10",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1471248/LyNGjx1",
+   "gente": [
+    "giuseppevt",
+    "annadan",
+    "giovannivt",
+    "rosasp"
+   ]
+  },
+  "m-def-1849": {
+   "id": "m-def-1849",
+   "anio": 1849,
+   "tipo": "Defunción",
+   "donde": "Lustra, 1849, n.º 17 (copia en la carpeta de la boda de 1860)",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037323/wr72rdn",
+   "gente": [
+    "francescocu",
+    "gaetanavac",
+    "pasqualecu",
+    "teresagi"
+   ]
+  },
+  "m-def-1853": {
+   "id": "m-def-1853",
+   "anio": 1853,
+   "tipo": "Defunción",
+   "donde": "Lustra, 1853, n.º 17",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037467/0MxrxdW",
+   "gente": [
+    "mariada",
+    "pasqualem",
+    "giuseppeda",
+    "graziacop"
+   ]
+  },
+  "m-mat-1860": {
+   "id": "m-mat-1860",
+   "anio": 1860,
+   "tipo": "Matrimonio",
+   "donde": "Lustra, 1860, n.º 2",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037399/wr72nqO",
+   "gente": [
+    "pasquale",
+    "filomena",
+    "antoniom",
+    "mariantoniav",
+    "francescocu",
+    "gaetanavac"
+   ]
+  },
+  "m-def-1863": {
+   "id": "m-def-1863",
+   "anio": 1863,
+   "tipo": "Defunción",
+   "donde": "Lustra, 1863, n.º 4",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037486/02qD3AM",
+   "gente": [
+    "pasqualem",
+    "mariada",
+    "antoniomv",
+    "girolama"
+   ]
+  },
+  "m-nac-1865": {
+   "id": "m-nac-1865",
+   "anio": 1865,
+   "tipo": "Nacimiento",
+   "donde": "Lustra, 1865, n.º 6",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1037587/5vBPqMr",
+   "gente": [
+    "annamaria",
+    "pasquale",
+    "filomena"
+   ]
+  },
+  "m-nac-1879": {
+   "id": "m-nac-1879",
+   "anio": 1879,
+   "tipo": "Nacimiento",
+   "donde": "Lustra, 1879, n.º 1",
+   "sitio": "FamilySearch",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQG-7WV7",
+   "gente": [
+    "pasquale",
+    "filomena"
+   ]
+  },
+  "m-nac-1900": {
+   "id": "m-nac-1900",
+   "anio": 1900,
+   "tipo": "Nacimiento",
+   "donde": "Rutino, 1900, n.º 33",
+   "sitio": "FamilySearch",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899X-Z7BJ",
+   "gente": [
+    "giuseppe",
+    "annamaria"
+   ]
+  },
+  "m-pub-1907": {
+   "id": "m-pub-1907",
+   "anio": 1907,
+   "tipo": "Publicación de matrimonio",
+   "donde": "Lustra, 1907, n.º 2",
+   "sitio": "FamilySearch",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQG-74JJ",
+   "gente": [
+    "pasquale",
+    "filomena"
    ]
   },
   "r-pub-1888": {
@@ -7939,6 +8833,42 @@ window.DATOS = {
     "saveria"
    ]
   },
+  "l-def-1825s": {
+   "id": "l-def-1825s",
+   "anio": 1825,
+   "tipo": "Defunción",
+   "donde": "Licodia, 1825, n.º 90",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69529/w68oYDe",
+   "gente": []
+  },
+  "l-def-1827s": {
+   "id": "l-def-1827s",
+   "anio": 1827,
+   "tipo": "Defunción",
+   "donde": "Licodia, 1827, n.º 70",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69531/5xeRy9o",
+   "gente": []
+  },
+  "l-def-1832m": {
+   "id": "l-def-1832m",
+   "anio": 1832,
+   "tipo": "Defunción",
+   "donde": "Licodia, 1832, n.º 185",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69536/0noabjq",
+   "gente": []
+  },
+  "l-def-1832p": {
+   "id": "l-def-1832p",
+   "anio": 1832,
+   "tipo": "Defunción",
+   "donde": "Licodia, 1832, n.º 187",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69536/LoYrRQV",
+   "gente": []
+  },
   "l-def-1834p": {
    "id": "l-def-1834p",
    "anio": 1834,
@@ -7974,6 +8904,15 @@ window.DATOS = {
     "gaetanol",
     "margaritac"
    ]
+  },
+  "l-def-1834m": {
+   "id": "l-def-1834m",
+   "anio": 1834,
+   "tipo": "Defunción",
+   "donde": "Licodia, 1834, n.º 193",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69538/wlGYvvm",
+   "gente": []
   },
   "l-cen-1748a": {
    "id": "l-cen-1748a",
@@ -8069,9 +9008,9 @@ window.DATOS = {
    "id": "l-mat-1820m",
    "anio": 1820,
    "tipo": "Matrimonio",
-   "donde": "Licodia, 1820, n.º 6 (en el índice)",
+   "donde": "Licodia, 1820, n.º 6",
    "sitio": "Portale Antenati",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69480/04amBDY",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69480/0JboV1d",
    "gente": []
   },
   "l-mat-1822b": {
@@ -8127,18 +9066,18 @@ window.DATOS = {
    "id": "l-mat-1825v",
    "anio": 1825,
    "tipo": "Matrimonio",
-   "donde": "Licodia, 1825, n.º 27 (en el índice)",
+   "donde": "Licodia, 1825, n.º 27",
    "sitio": "Portale Antenati",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69485/LPRoaG1",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69485/wQ8rYJ8",
    "gente": []
   },
   "l-mat-1829f": {
    "id": "l-mat-1829f",
    "anio": 1829,
    "tipo": "Matrimonio",
-   "donde": "Licodia, 1829, n.º 23 (en el índice)",
+   "donde": "Licodia, 1829, n.º 23",
    "sitio": "Portale Antenati",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69489/5YGYkV7",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69489/wO4bEqJ",
    "gente": []
   },
   "l-def-1837": {
@@ -8173,9 +9112,9 @@ window.DATOS = {
    "id": "l-mat-1844r",
    "anio": 1844,
    "tipo": "Matrimonio",
-   "donde": "Licodia, 1844, n.º 40 (en el índice)",
+   "donde": "Licodia, 1844, n.º 40",
    "sitio": "Portale Antenati",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69504/wO4bONB",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69504/wE7nobW",
    "gente": []
   },
   "l-def-1857e": {
@@ -8203,6 +9142,15 @@ window.DATOS = {
     "paolov",
     "paoladib"
    ]
+  },
+  "l-def-1853m": {
+   "id": "l-def-1853m",
+   "anio": 1853,
+   "tipo": "Defunción",
+   "donde": "Licodia, 1853, n.º 108",
+   "sitio": "Portale Antenati",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua69564/wE7nrqd",
+   "gente": []
   },
   "b-ent-1797": {
    "id": "b-ent-1797",
