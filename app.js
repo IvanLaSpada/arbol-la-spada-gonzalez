@@ -467,6 +467,7 @@ function abrirLinea(k, r) {
     + (v.nivel !== 'priv' && v.n ? `<h3>${v.nivel === 'rojo' ? 'Papeles en que se apoya' : 'Papeles'}</h3>${v.ds.map(d => `<button class="pers" data-doc="${d.id}">${ico('doc')}<span><b>${esc(d.tipo)} · ${esc(d.fecha)}</b><span>${esc(d.fuente)}</span></span></button>`).join('')}${v.as.map(filaActa).join('')}` : ''));
 }
 const lzL = $('#lienzoL'), tocarL = el => { if (!el) return; if (el.dataset.l) abrirLinea(...el.dataset.l.split('|')); else if (el.dataset.p) abrirPersona(el.dataset.p); else if (el.dataset.h) agregar(el.dataset.h, el.dataset.r); };
+if (lzL) { // con un index.html viejo en la caché del navegador falta el lienzo: que no se rompa el resto
 arrastrable(lzL, (dx, dy) => { camL.x += dx; camL.y += dy; camaraL(); }, (f, x, y) => acercarL(f, x, y), e => tocarL(e.target.closest('[data-l],[data-p],[data-h]')));
 lzL.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tocarL(e.target.closest('[data-l],[data-p],[data-h]')); } });
 lzL.addEventListener('pointermove', e => {
@@ -476,6 +477,7 @@ lzL.addEventListener('pointermove', e => {
   globo.hidden = false; globo.style.left = e.clientX + 'px'; globo.style.top = e.clientY + 'px';
 });
 lzL.addEventListener('pointerleave', () => globo.hidden = true);
+}
 
 /* ---------- acciones generales ---------- */
 const menu = $('#menu'), bM = $('#btnMenu'), verMenu = v => { menu.hidden = !v; bM.setAttribute('aria-expanded', v); };
